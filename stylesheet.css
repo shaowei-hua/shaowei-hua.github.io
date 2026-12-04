@@ -213,7 +213,7 @@ h2 {
   height: auto;
   display: block;
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 8px;
 }
 
 .name {
