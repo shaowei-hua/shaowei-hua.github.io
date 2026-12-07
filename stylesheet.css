@@ -188,7 +188,7 @@ h2 {
 
 .page {
   width: 100%;
-  max-width: 816px;
+  max-width: 920px;
   margin: 0 auto;
   padding: 8px;
 }
@@ -252,7 +252,7 @@ h2 {
 }
 
 .paper {
-  grid-template-columns: 272px minmax(0, 1fr);
+  grid-template-columns: 352px minmax(0, 1fr);
 }
 
 .paper.highlighted {
@@ -305,8 +305,8 @@ h2 {
 }
 
 .one {
-  width: 240px;
-  height: 135px;
+  width: 320px;
+  height: 180px;
   position: relative;
 }
 
@@ -316,8 +316,8 @@ h2 {
 }
 
 .two {
-  width: 240px;
-  height: 135px;
+  width: 320px;
+  height: 180px;
   position: absolute;
   opacity: 0;
   pointer-events: none;
