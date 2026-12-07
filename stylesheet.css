@@ -79,7 +79,7 @@ section { margin-bottom: 44px; }
 .news { list-style: none; padding: 0; margin: 0; }
 .news li { display: flex; gap: 14px; padding: 6px 0; }
 .date {
-  flex: 0 0 auto; min-width: 64px;
+  flex: 0 0 auto; min-width: 76px;
   color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums;
 }
 
