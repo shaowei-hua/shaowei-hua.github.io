@@ -127,6 +127,7 @@ a.thumb:hover img { transform: scale(1.03); }
   color: var(--badge); background: var(--badge-bg);
 }
 .badge.pending { color: var(--badge-pending); background: var(--badge-pending-bg); }
+.badge.patent { color: #7a3e00; background: #fbecd7; }
 .links-row { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 10px; font-size: .9rem; font-weight: 500; }
 .award { margin: 0 0 10px; font-size: .88rem; font-weight: 600; color: var(--award); }
 .award::before { content: "\2605\00a0"; }
